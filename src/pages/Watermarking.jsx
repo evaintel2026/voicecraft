@@ -58,8 +58,8 @@ const WatermarkDemo = () => {
                 className={`w-1 rounded-full transition-all duration-300 ${
                   isPlaying ? 'bg-primary-500' : 'bg-dark-500'
                 }`}
-                style={{ 
-                  height: `${20 + Math.sin(i * 0.3) * 30 + Math.random() * 20}%`,
+                style={{
+                  height: `${20 + Math.sin(i * 0.3) * 30 + Math.cos(i * 0.7) * 20}%`,
                 }}
               />
             ))}

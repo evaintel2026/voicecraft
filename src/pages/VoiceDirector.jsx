@@ -6,9 +6,8 @@ import {
 } from 'lucide-react'
 import { voiceTalents, directorSessions } from '../data/mockData'
 
-const Message = ({ message, isLast }) => {
+const Message = ({ message }) => {
   const isClient = message.role === 'client'
-  const isDirector = message.role === 'director'
   const isSystem = message.role === 'system'
 
   if (isSystem) {
@@ -129,8 +128,8 @@ const VoiceRecorder = ({ onMessage }) => {
               <div 
                 key={i}
                 className="w-1 bg-error rounded-full animate-pulse"
-                style={{ 
-                  height: `${12 + Math.random() * 20}px`,
+                style={{
+                  height: `${12 + Math.sin(i * 1.5) * 10 + 10}px`,
                   animationDelay: `${i * 100}ms`
                 }}
               />

@@ -23,7 +23,6 @@ const StatusBadge = ({ status }) => {
 
 const ApprovalCard = ({ approval, viewMode }) => {
   const [isPlaying, setIsPlaying] = useState(false)
-  const [showActions, setShowActions] = useState(false)
   const talent = voiceTalents.find(t => t.id === approval.talentId)
 
   if (viewMode === 'talent') {
@@ -83,7 +82,7 @@ const ApprovalCard = ({ approval, viewMode }) => {
               <div 
                 key={i}
                 className={`w-1 rounded-full transition-all ${isPlaying ? 'bg-primary-400' : 'bg-dark-500'}`}
-                style={{ height: `${20 + Math.sin(i * 0.4) * 40 + Math.random() * 20}%` }}
+                style={{ height: `${20 + Math.sin(i * 0.4) * 40 + Math.sin(i * 1.7) * 20}%` }}
               />
             ))}
           </div>

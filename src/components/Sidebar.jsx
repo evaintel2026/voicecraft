@@ -33,7 +33,7 @@ export default function Sidebar({ currentPage, setCurrentPage }) {
           </div>
           <div>
             <h1 className="text-xl font-bold text-white">VoiceCraft</h1>
-            <p className="text-xs text-dark-400">Studio Platform</p>
+            <p className="text-xs text-dark-400">Naru Studio </p>
           </div>
         </div>
       </div>
@@ -94,13 +94,13 @@ export default function Sidebar({ currentPage, setCurrentPage }) {
       <div className="p-4 border-t border-white/5">
         <div className="flex items-center gap-3">
           <img 
-            src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=80" 
+            src="https://poc-general-resources.s3.eu-central-1.amazonaws.com/profiles/Screenshot+2026-02-02+at+12.58.36.png" 
             alt="User" 
             className="w-10 h-10 rounded-full object-cover"
           />
           <div className="flex-1 min-w-0">
-            <p className="text-sm font-medium text-white truncate">Alex Morgan</p>
-            <p className="text-xs text-dark-400 truncate">Studio Admin</p>
+            <p className="text-sm font-medium text-white truncate">Marcos Núñez</p>
+            <p className="text-xs text-dark-400 truncate">Naru Labs</p>
           </div>
         </div>
       </div>

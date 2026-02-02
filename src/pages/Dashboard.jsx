@@ -1,25 +1,28 @@
 import { Users, Shield, CheckCircle, TrendingUp, Globe, Radio, Tv, Smartphone } from 'lucide-react'
 import { dashboardStats, watermarkedTracks } from '../data/mockData'
 
-const StatCard = ({ icon: Icon, label, value, trend, color }) => (
-  <div className="glass-card p-6">
-    <div className="flex items-start justify-between">
-      <div>
-        <p className="text-dark-400 text-sm font-medium">{label}</p>
-        <p className="text-3xl font-bold text-white mt-2">{value}</p>
-        {trend && (
-          <div className="flex items-center gap-1 mt-2">
-            <TrendingUp className="w-4 h-4 text-success" />
-            <span className="text-success text-sm font-medium">{trend}</span>
-          </div>
-        )}
-      </div>
-      <div className={`w-12 h-12 rounded-xl ${color} flex items-center justify-center`}>
-        <Icon className="w-6 h-6 text-white" />
+const StatCard = ({ icon, label, value, trend, color }) => {
+  const Icon = icon
+  return (
+    <div className="glass-card p-6">
+      <div className="flex items-start justify-between">
+        <div>
+          <p className="text-dark-400 text-sm font-medium">{label}</p>
+          <p className="text-3xl font-bold text-white mt-2">{value}</p>
+          {trend && (
+            <div className="flex items-center gap-1 mt-2">
+              <TrendingUp className="w-4 h-4 text-success" />
+              <span className="text-success text-sm font-medium">{trend}</span>
+            </div>
+          )}
+        </div>
+        <div className={`w-12 h-12 rounded-xl ${color} flex items-center justify-center`}>
+          <Icon className="w-6 h-6 text-white" />
+        </div>
       </div>
     </div>
-  </div>
-)
+  )
+}
 
 const MediaIcon = ({ type }) => {
   switch (type) {

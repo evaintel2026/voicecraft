@@ -20,8 +20,8 @@ const AudioPlayer = ({ demo, isPlaying, onToggle }) => (
         <div 
           key={i}
           className={`w-1 rounded-full transition-all duration-150 ${isPlaying ? 'bg-primary-400' : 'bg-dark-500'}`}
-          style={{ 
-            height: `${Math.random() * 100}%`,
+          style={{
+            height: `${30 + Math.sin(i * 0.8) * 50 + Math.cos(i * 1.2) * 20}%`,
             animationDelay: `${i * 50}ms`
           }}
         />
