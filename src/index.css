@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  body {
+    @apply bg-dark-900 text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-dark-800/50 backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent;
+  }
+  
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-400 hover:to-primary-500 
+           text-white font-semibold rounded-xl transition-all duration-200 shadow-lg shadow-primary-500/25
+           hover:shadow-primary-500/40 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 bg-dark-700 hover:bg-dark-600 text-white font-semibold rounded-xl 
+           transition-all duration-200 border border-white/10;
+  }
+  
+  .btn-accent {
+    @apply px-6 py-3 bg-gradient-to-r from-accent-500 to-accent-600 hover:from-accent-400 hover:to-accent-500 
+           text-white font-semibold rounded-xl transition-all duration-200 shadow-lg shadow-accent-500/25;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-dark-800 border border-white/10 rounded-xl text-white 
+           placeholder-dark-400 focus:outline-none focus:border-primary-500 focus:ring-2 
+           focus:ring-primary-500/20 transition-all;
+  }
+  
+  .waveform-bar {
+    @apply w-1 bg-gradient-to-t from-primary-500 to-accent-400 rounded-full;
+  }
+  
+  .status-badge {
+    @apply px-3 py-1 text-xs font-semibold rounded-full;
+  }
+  
+  .status-pending {
+    @apply bg-warning/20 text-warning;
+  }
+  
+  .status-approved {
+    @apply bg-success/20 text-success;
+  }
+  
+  .status-rejected {
+    @apply bg-error/20 text-error;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-dark-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-dark-500;
+}
+
+/* Audio waveform animation */
+@keyframes waveform-animation {
+  0%, 100% { height: 20%; }
+  50% { height: 100%; }
+}
+
+.waveform-animated > div:nth-child(odd) {
+  animation: waveform-animation 0.8s ease-in-out infinite;
+}
+
+.waveform-animated > div:nth-child(even) {
+  animation: waveform-animation 0.8s ease-in-out infinite 0.2s;
+}
